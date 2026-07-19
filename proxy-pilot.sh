@@ -5,7 +5,7 @@
 # @raycast.mode compact
 
 # @raycast.icon 🧑🏻‍✈️
-# @raycast.packageName feriun.proxy-pilot
+# @raycast.packageName feriun
 
 # Arguments
 # @raycast.argument1 { "type": "dropdown", "placeholder": "Action" , "data": [{"title": "Start", "value": "on"}, {"title": "Stop", "value": "off"}]}

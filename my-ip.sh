@@ -5,7 +5,7 @@
 # @raycast.mode silent
 
 # @raycast.icon 🛜
-# @raycast.packageName feriun.ip.info
+# @raycast.packageName feriun
 
 # Arguments
 # @raycast.argument1 { "type": "dropdown", "placeholder": "Mode" , "data": [{"title": "Use Proxy", "value": "on"}, {"title": "No Proxy", "value": "off"}]}
